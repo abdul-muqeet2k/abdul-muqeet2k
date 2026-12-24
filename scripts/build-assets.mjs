@@ -2,7 +2,7 @@
 // Run: node scripts/build-assets.mjs
 // Each picture is made twice, for GitHub's light and dark themes.
 
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -137,6 +137,22 @@ function hero(t) {
 
   // name and statement
   body += `<rect width="${W}" height="${H}" fill="${t.bg}"/>`;
+  const rand = ((s) => () => (s = (s * 16807) % 2147483647) / 2147483647)(11);
+  const hues = ["wp", "sh", "lv"].map((k) => t.stack[k].c);
+  [0, 1, 2].forEach((g) => {
+    const dots = Array.from({ length: 18 }, () => [rand() * 1280, rand() * H])
+      .filter(([x, y]) => x > 640 || y < 300); // keep the small text clear
+    let net = "";
+    dots.forEach(([x, y], i) => {
+      dots.slice(i + 1).forEach(([a, b]) => {
+        const d = Math.hypot(a - x, b - y);
+        if (d < 260) net += `<path d="M${x.toFixed(0)} ${y.toFixed(0)}L${a.toFixed(0)} ${b.toFixed(0)}" stroke="${hues[g]}" stroke-opacity="${(0.42 * (1 - d / 260) + 0.08).toFixed(2)}" stroke-width="1.5"/>`;
+      });
+      net += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(2.5 + rand() * 3).toFixed(1)}" fill="${hues[g]}" fill-opacity=".75"/>`;
+    });
+    body += `<g class="n${g}">${net}</g>`;
+    css += `.n${g}{animation:n${g} ${16 + g * 5}s ease-in-out infinite alternate}@keyframes n${g}{from{transform:translate(${-26 + g * 20}px,${18 - g * 14}px)}to{transform:translate(${30 - g * 26}px,${-20 + g * 18}px)}}`;
+  });
   body += `<g class="rise" style="animation-delay:.05s"><text x="48" y="146" font-size="146" font-weight="900" letter-spacing="-6" fill="${t.ink}">Abdul</text></g>`;
   body += `<g class="rise" style="animation-delay:.15s"><text x="48" y="276" font-size="146" font-weight="900" letter-spacing="-6" fill="${t.ink}">Muqeet</text></g>`;
   body += `<g class="rise" style="animation-delay:.3s"><text x="52" y="358" font-size="25" font-weight="700" fill="${t.ink}">WordPress, Shopify and Laravel developer.</text>`;
@@ -404,6 +420,145 @@ function activity(t, s) {
   return svg(W, H, `GitHub activity of Abdul Muqeet: ${s.contributions} contributions in the last year, ${s.currentStreak}-day current streak, ${s.repos} public repositories`, body, css);
 }
 
+/* ---------------- project reel: two rows of real screenshots drifting in opposite directions ---------------- */
+
+function reel() {
+  const W = 1280, TW = 340, TH = 190, GAP = 16, H = TH * 2 + GAP;
+  const files = readdirSync(src("reel")).sort();
+  let body = "", css = "";
+  [1, 2].forEach((row) => {
+    const names = files.filter((f) => f.startsWith(`${row}-`));
+    const run = names.length * (TW + GAP), y = (row - 1) * (TH + GAP);
+    const tiles = names.map((f, i) => `<image href="data:image/webp;base64,${readFileSync(join(src("reel"), f)).toString("base64")}" x="${i * (TW + GAP)}" y="${y}" width="${TW}" height="${TH}"/>`).join("");
+    // the strip is drawn twice, so the loop has no visible seam
+    body += `<g class="r${row}"><g id="s${row}">${tiles}</g><use href="#s${row}" x="${run}"/></g>`;
+    const [a, b] = row === 1 ? [0, -run] : [-run, 0];
+    css += `.r${row}{animation:r${row} ${names.length * 7}s linear infinite}@keyframes r${row}{from{transform:translateX(${a}px)}to{transform:translateX(${b}px)}}`;
+  });
+  return svg(W, H, "Projects by Abdul Muqeet: WordPress and Laravel sites, Shopify stores, custom plugins and the Alpha Merge Downloader", body, css);
+}
+
+/* ---------------- 50 projects by platform, counted from abdul.ecomflows.net on 2026-12-24 ---------------- */
+
+const PLATFORMS = [
+  ["WordPress, WooCommerce", 30, "wp"],
+  ["Shopify", 14, "sh"],
+  ["Custom code", 7, "cu"],
+  ["Laravel", 6, "lv"],
+];
+const PROOF = [["260+", "client reviews"], ["12+", "companies and agencies"], ["3", "custom WordPress plugins"], ["6", "countries with clients"]];
+
+function projects(t) {
+  const W = 1280, H = 520;
+  let body = panel(t, W, H, "projects --count --by platform");
+  PLATFORMS.forEach(([name, n, key], i) => {
+    const y = 104 + i * 62, c = tint(t, key);
+    body += `<text x="40" y="${y + 30}" font-size="22" font-weight="700" fill="${t.cardInk}">${esc(name)}</text>`;
+    for (let k = 0; k < n; k++) body += `<rect ${show(0.3 + i * 0.25 + k * 0.03)} x="${372 + k * 26}" y="${y + 6}" width="21" height="34" fill="${c}"/>`;
+    body += `<text x="1240" y="${y + 38}" text-anchor="end" font-size="40" font-weight="900" letter-spacing="-1.5" fill="${c}">${n}</text>`;
+  });
+  body += `<text x="40" y="372" font-size="14" font-family="${MONO}" fill="${t.comment}">50 projects in the portfolio. Seven use two platforms and are counted in both.</text>`;
+  PROOF.forEach(([n, label], i) => {
+    const x = 40 + i * 305;
+    body += `<g ${show(1.3 + i * 0.1)}><text x="${x}" y="456" font-size="52" font-weight="900" letter-spacing="-2" fill="${t.cardInk}">${n}</text><text x="${x + 2}" y="486" font-size="16" fill="${t.comment}">${label}</text></g>`;
+  });
+  return svg(W, H, "50 portfolio projects by platform: 30 WordPress and WooCommerce, 14 Shopify, 7 custom code, 6 Laravel", body, POP);
+}
+
+/* ---------------- how Alpha Merge downloads one file over several links ---------------- */
+
+const LINKS = [
+  ["Ethernet", "#F08A24", 16, 1.5],
+  ["Wi-Fi", "#46D38A", 10, 2.3],
+  ["Phone hotspot", "#4C8DF6", 6, 3.6],
+];
+
+function merge(t) {
+  const W = 1280, H = 470, T = 9; // seconds per loop
+  let body = panel(t, W, H, "alpha-merge get big-file.zip --connections 32"), css = POP;
+  const X0 = 210, X1 = 850;
+  body += `<rect x="40" y="110" width="150" height="236" fill="${t.tone}"/><text x="60" y="222" font-size="21" font-weight="700" fill="${t.cardInk}">Server</text><text x="60" y="248" font-size="14" font-family="${MONO}" fill="${t.comment}">one file</text>`;
+  LINKS.forEach(([name, c, n, dur], i) => {
+    const y = 144 + i * 84;
+    body += `<text x="${X0}" y="${y - 12}" font-size="17" font-weight="700" fill="${t.cardInk}">${name}</text><text x="${X1}" y="${y - 12}" text-anchor="end" font-size="14" font-family="${MONO}" fill="${c}">${n} connections</text>`;
+    body += `<rect x="${X0}" y="${y}" width="${X1 - X0}" height="16" fill="${t.tone}"/>`;
+    for (let k = 0; k < 4; k++) body += `<rect class="p${i}" style="animation-delay:-${((k * dur) / 4).toFixed(2)}s" x="${X0}" y="${y}" width="44" height="16" fill="${c}"/>`;
+    css += `.p${i}{animation:p${i} ${dur}s linear infinite}@keyframes p${i}{to{transform:translateX(${X1 - X0 - 44}px)}}`;
+  });
+  // the finished file: 32 parts, each in the colour of the link that fetched it
+  const parts = [];
+  const left = LINKS.map((l) => l[2]);
+  for (let k = 0; k < 32; k++) {
+    const i = left.map((n, j) => [n / LINKS[j][2], j]).sort((a, b) => b[0] - a[0])[0][1];
+    left[i]--; parts.push(LINKS[i][1]);
+  }
+  body += `<rect x="880" y="110" width="360" height="236" fill="${t.tone}"/><text x="900" y="146" font-size="21" font-weight="700" fill="${t.cardInk}">Your PC</text><text x="1220" y="146" text-anchor="end" font-size="14" font-family="${MONO}" fill="${t.comment}">32 parts, 1 file</text>`;
+  parts.forEach((c, k) => {
+    const at = 4 + k * 2.3;
+    css += `.f${k}{animation:f${k} ${T}s linear infinite both}@keyframes f${k}{0%,${at.toFixed(1)}%{opacity:.12}${(at + 1).toFixed(1)}%,96%{opacity:1}100%{opacity:.12}}`;
+    body += `<rect class="f${k}" x="${900 + (k % 8) * 40.5}" y="${168 + Math.floor(k / 8) * 41}" width="36" height="36" fill="${c}"/>`;
+  });
+  body += `<text x="40" y="396" font-size="19" font-weight="700" fill="${t.cardInk}">Faster links fetch more of the file.</text>`;
+  body += `<text x="40" y="426" font-size="19" fill="${t.cardInk}">When a connection finishes, it takes over half of the largest part still downloading, so none of them sits idle.</text>`;
+  return svg(W, H, "How Alpha Merge Downloader works: one file is split over Ethernet, Wi-Fi and a phone hotspot with up to 32 connections, then joined on your PC", body, css);
+}
+
+/* ---------------- client reviews, word for word from abdul.ecomflows.net ---------------- */
+
+const REVIEWS = [
+  ["This Shopify ecommerce website developer is amazing. I got amazed by the level of work he provided. He went above and beyond.", "holmanjanelle", "United States, Shopify", "sh"],
+  ["Abdul brings an excellent combination of technical expertise and creativity.", "VitalAxion", "Management team, WooCommerce", "wp"],
+  ["His work on CRM functionality, dashboard development and multi-tenant architecture demonstrates strong development and analytical capabilities.", "EBlink CRM", "Product management team, Laravel", "lv"],
+  ["Abdul demonstrates exceptional expertise in website development, security and custom software solutions.", "Zee Medical Billing", "Management team, WordPress and security", "wp"],
+  ["Wonderful work. Your deep expertise in web design is evident in every detail: clean, thoughtful, and exceptionally executed.", "jujujackpot", "Singapore, Shopify", "sh"],
+];
+
+function reviews(t) {
+  const W = 1280, H = 400, SLOT = 6, LOOP = REVIEWS.length * SLOT;
+  const pct = (s) => ((s / LOOP) * 100).toFixed(2) + "%";
+  let body = `<rect width="${W}" height="${H}" fill="${t.card}"/>`, css = "";
+  const star = "M0-13 3.8-4.6 13-3.7 6.100 2.600 8.100 11.600 0 6.900-8.100 11.600-6.100 2.600-13-3.700-3.800-4.600Z";
+  body += `<text x="40" y="176" font-size="150" font-weight="900" letter-spacing="-7" fill="${t.cardInk}">5.0</text>`;
+  for (let i = 0; i < 5; i++) body += `<path ${show(0.3 + i * 0.12)} transform="translate(${60 + i * 40} 222) scale(1.25)" d="${star}" fill="#F5B301"/>`;
+  body += `<text x="42" y="284" font-size="22" font-weight="700" fill="${t.cardInk}">260+ client reviews</text><text x="42" y="314" font-size="18" fill="${t.comment}">Level 2 seller on Fiverr</text>`;
+  REVIEWS.forEach(([quote, who, where, key], k) => {
+    const a = k * SLOT, c = t.stack[key].tint, lines = wrap(quote, 42);
+    const y = 200 - (lines.length * 46) / 2;
+    css += `.q${k}{animation:q${k} ${LOOP}s linear infinite both}@keyframes q${k}{0%{opacity:${k ? 0 : 1};transform:none}${k ? `${pct(a)}{opacity:0;transform:translateY(26px)}${pct(a + 0.5)}{opacity:1;transform:none}` : ""}${pct(a + SLOT - 0.5)}{opacity:1;transform:none}${pct(a + SLOT - 0.05)}{opacity:0;transform:translateY(-26px)}100%{opacity:0}}`;
+    body += `<g class="q${k}"${k ? ' opacity="0"' : ""}>`;
+    lines.forEach((l, j) => (body += `<text x="430" y="${y + j * 46}" font-size="35" font-weight="700" letter-spacing="-.6" fill="${t.cardInk}">${esc(l)}</text>`));
+    body += `<text x="430" y="${y + lines.length * 46 + 14}" font-size="20" font-weight="700" fill="${c}">${esc(who)}</text><text x="430" y="${y + lines.length * 46 + 42}" font-size="17" fill="${t.comment}">${esc(where)}</text></g>`;
+    body += `<rect x="${430 + k * 162}" y="364" width="150" height="5" fill="${t.tone}"/><rect class="b${k}" x="${430 + k * 162}" y="364" width="150" height="5" fill="${c}"/>`;
+    css += `.b${k}{transform-box:fill-box;transform-origin:0 50%;animation:b${k} ${LOOP}s linear infinite both}@keyframes b${k}{0%,${pct(a)}{transform:scaleX(0)}${pct(a + SLOT - 0.05)}{transform:scaleX(1)}${pct(Math.min(a + SLOT, LOOP))},100%{transform:scaleX(0)}}`;
+  });
+  css += `${POP}@media (prefers-reduced-motion:reduce){.q1,.q2,.q3,.q4{opacity:0}}`;
+  return svg(W, H, "Client reviews: 5.0 from 260+ reviews. " + REVIEWS.map(([q, w]) => `${w}: ${q}`).join(" "), body, css);
+}
+
+/* ---------------- how AI is used in a build ---------------- */
+
+const STEPS = [
+  ["Scope", ["Read the codebase", "and the brief, then", "plan every change"], "wp"],
+  ["Build", ["Claude Code and MCP", "servers write the", "first draft"], "sh"],
+  ["Review", ["I read every diff, run", "the tests and check it", "in a real browser"], "lv"],
+  ["Ship", ["Deploy, monitor and", "support it after", "launch"], "ok"],
+];
+
+function ai(t) {
+  const W = 1280, H = 400, T = 8;
+  let body = panel(t, W, H, "claude --build --with-human-review"), css = POP;
+  body += `<rect x="40" y="118" width="1200" height="8" fill="${t.tone}"/><rect class="flow" x="40" y="118" width="1200" height="8" fill="${t.cardInk}"/>`;
+  css += `.flow{transform-box:fill-box;transform-origin:0 50%;animation:flow ${T}s linear infinite both}@keyframes flow{0%{transform:scaleX(0)}88%,100%{transform:scaleX(1)}}`;
+  STEPS.forEach(([name, lines, key], i) => {
+    const x = 40 + i * 304, c = tint(t, key), at = i * 22;
+    css += `.a${i}{animation:a${i} ${T}s linear infinite both}@keyframes a${i}{0%,${at}%{opacity:${i ? 0.25 : 1}}${at + 3}%,97%{opacity:1}100%{opacity:${i ? 0.25 : 1}}}`;
+    body += `<g class="a${i}"><rect x="${x}" y="108" width="28" height="28" fill="${c}"/><text x="${x}" y="218" font-size="58" font-weight="900" letter-spacing="-2.500" fill="${c}">${name}</text>`;
+    lines.forEach((l, j) => (body += `<text x="${x + 2}" y="${262 + j * 30}" font-size="21" fill="${t.cardInk}">${esc(l)}</text>`));
+    body += `</g>`;
+  });
+  return svg(W, H, "How I build with AI: scope, build with Claude Code and MCP servers, review every diff and test, then ship and support", body, css);
+}
+
 /* ---------------- buttons and closing ---------------- */
 
 function button(t, label, w) {
@@ -430,14 +585,15 @@ function closing(t) {
 const statsFile = join(here, "stats.json");
 const stats = existsSync(statsFile) ? JSON.parse(readFileSync(statsFile, "utf8")) : null;
 
-const BUTTONS = [["portfolio", "See the portfolio", 236], ["email", "Email me", 160], ["fiverr", "Hire me on Fiverr", 236]];
+const BUTTONS = [["portfolio", "See the portfolio", 236], ["linkedin", "LinkedIn", 160], ["email", "Email me", 160], ["fiverr", "Hire me on Fiverr", 236]];
 
 for (const [mode, t] of Object.entries(THEMES)) {
   writeFileSync(out(`hero-${mode}.svg`), hero(t));
   writeFileSync(out(`stacks-${mode}.svg`), stacks(t));
   writeFileSync(out(`closing-${mode}.svg`), closing(t));
-  for (const [name, fn] of Object.entries({ skills, security, checklist, timeline })) writeFileSync(out(`${name}-${mode}.svg`), fn(t));
+  for (const [name, fn] of Object.entries({ skills, security, checklist, timeline, projects, merge, reviews, ai })) writeFileSync(out(`${name}-${mode}.svg`), fn(t));
   if (stats) writeFileSync(out(`activity-${mode}.svg`), activity(t, stats));
   BUTTONS.forEach(([id, label, w]) => writeFileSync(out(`btn-${id}-${mode}.svg`), button(t, label, w)));
 }
+writeFileSync(out("reel.svg"), reel());
 console.log("assets written");

@@ -67,17 +67,17 @@ function wrap(text, max) {
 
 const SNIPPETS = [
   {
-    key: "wp", stack: "WordPress", file: "zee-security-sentinel.php",
+    key: "wp", stack: "WordPress", file: "wp-sentinel-security.php",
     lines: [
       ["", "<?php"],
       ["c", "/**"],
-      ["c", " * Plugin Name: Zee Security Sentinel"],
-      ["c", " * Description: Firewall and login protection."],
+      ["c", " * Plugin Name: WP Sentinel Security"],
+      ["c", " * Description: Hack scanner and login lockout."],
       ["c", " */"],
       ["", "add_action('wp_login_failed', function ($user) {"],
       ["", "  $ip   = $_SERVER['REMOTE_ADDR'];"],
-      ["s", "  $hits = (int) get_transient(\"zss_$ip\") + 1;"],
-      ["s", "  set_transient(\"zss_$ip\", $hits, HOUR_IN_SECONDS);"],
+      ["s", "  $hits = (int) get_transient(\"wss_$ip\") + 1;"],
+      ["s", "  set_transient(\"wss_$ip\", $hits, HOUR_IN_SECONDS);"],
       ["", "});"],
     ],
   },
@@ -215,7 +215,7 @@ const STACKS = [
   ["wp", "WordPress", "Custom themes and plugins, WooCommerce, Elementor, ACF and Gutenberg, built so a client can run the site without me.", "Built: Berlet Plastic Surgery, Zee Medical Billing, Open Road Access, VitalAxion."],
   ["sh", "Shopify", "Online Store 2.0 themes in Liquid, sections a merchant can edit, metafields, Shopify APIs and app integrations.", "Built: ShopGate Hub, The Tile Craft, Merlin Catering, Raza Beauty."],
   ["lv", "Laravel", "SaaS platforms, multi-tenant CRMs, client portals and REST APIs in Laravel and MySQL, with Inertia and React.", "Built: EBlink CRM, States Credentialing CRM, Salflows, Samnadhub."],
-  ["cu", "Custom", "WordPress security and speed plugins, Windows apps, Chrome extensions, AI agents and API integrations.", "Built: Alpha Merge Downloader, Zee Security Sentinel, Speed Optimizer."],
+  ["cu", "Custom", "WordPress security and speed plugins, Windows apps, Chrome extensions, AI agents and API integrations.", "Built: Alpha Merge Downloader, WP Sentinel Security, Speed Optimizer."],
 ];
 
 function stacks(t) {
@@ -287,7 +287,7 @@ function skills(t) {
 const NODES = [
   ["Visitor", ["browser or bot", "HTTPS only"]],
   ["Cloudflare", ["WAF and CDN", "SSL + HSTS", "bot fight mode"]],
-  ["Firewall", ["Security Sentinel", "login rate limits", "IP blocklist"]],
+  ["Firewall", ["WP Sentinel", "login rate limits", "IP blocklist"]],
   ["App", ["WordPress, Laravel", "nonces and roles", "sanitised input"]],
   ["Backups", ["daily, offsite", "tested restores"]],
 ];

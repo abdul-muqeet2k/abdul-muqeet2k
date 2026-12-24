@@ -1,33 +1,33 @@
 <a href="https://abdul.ecomflows.net/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=5">
-    <img src="assets/hero-light.svg?v=5" width="100%" alt="Abdul Muqeet, senior WordPress, Shopify and Laravel developer. 7+ years, 300+ stores and sites, 50 projects, 5.0 Fiverr rating.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=6">
+    <img src="assets/hero-light.svg?v=6" width="100%" alt="Abdul Muqeet, senior WordPress, Shopify and Laravel developer. 7+ years, 300+ stores and sites, 50 projects, 5.0 Fiverr rating.">
   </picture>
 </a>
 
 <p>
-  <a href="https://abdul.ecomflows.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg?v=5"><img src="assets/btn-portfolio-light.svg?v=5" height="48" alt="See the portfolio of Abdul Muqeet"></picture></a>&nbsp;
-  <a href="https://www.linkedin.com/in/abdul-muqeet2k/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg?v=5"><img src="assets/btn-linkedin-light.svg?v=5" height="48" alt="Abdul Muqeet on LinkedIn"></picture></a>&nbsp;
-  <a href="mailto:muqeet.pugc@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg?v=5"><img src="assets/btn-email-light.svg?v=5" height="48" alt="Email Abdul Muqeet"></picture></a>&nbsp;
-  <a href="https://www.fiverr.com/dr_webexpert"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-fiverr-dark.svg?v=5"><img src="assets/btn-fiverr-light.svg?v=5" height="48" alt="Hire Abdul Muqeet on Fiverr"></picture></a>
+  <a href="https://abdul.ecomflows.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg?v=6"><img src="assets/btn-portfolio-light.svg?v=6" height="48" alt="See the portfolio of Abdul Muqeet"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/abdul-muqeet2k/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg?v=6"><img src="assets/btn-linkedin-light.svg?v=6" height="48" alt="Abdul Muqeet on LinkedIn"></picture></a>&nbsp;
+  <a href="mailto:muqeet.pugc@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg?v=6"><img src="assets/btn-email-light.svg?v=6" height="48" alt="Email Abdul Muqeet"></picture></a>&nbsp;
+  <a href="https://www.fiverr.com/dr_webexpert"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-fiverr-dark.svg?v=6"><img src="assets/btn-fiverr-light.svg?v=6" height="48" alt="Hire Abdul Muqeet on Fiverr"></picture></a>
 </p>
 
-<a href="https://abdul.ecomflows.net/"><img src="assets/reel.svg?v=5" width="100%" alt="Moving reel of projects by Abdul Muqeet: WordPress and Laravel sites, Shopify stores, custom plugins and the Alpha Merge Downloader"></a>
+<a href="https://abdul.ecomflows.net/"><img src="assets/reel.svg?v=6" width="100%" alt="Moving reel of projects by Abdul Muqeet: WordPress and Laravel sites, Shopify stores, custom plugins and the Alpha Merge Downloader"></a>
 
 I'm **Abdul Muqeet**, a senior **WordPress developer**, **Shopify developer** and **Laravel developer**. Since 2019 I have worked remotely for clients in the US, the UK, Canada, the UAE and South Africa: custom WordPress themes and plugins, WooCommerce and Shopify stores, and Laravel CRMs and SaaS apps. Every site ships fast (Core Web Vitals), search-ready (technical SEO and schema) and hardened against attacks.
 
 ## 50 projects
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg?v=5">
-  <img src="assets/projects-light.svg?v=5" width="100%" alt="50 portfolio projects by platform: 30 WordPress and WooCommerce, 14 Shopify, 7 custom code, 6 Laravel. 260+ client reviews, 12+ companies and agencies, 3 custom WordPress plugins, clients in 6 countries.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg?v=6">
+  <img src="assets/projects-light.svg?v=6" width="100%" alt="50 portfolio projects by platform: 30 WordPress and WooCommerce, 14 Shopify, 7 custom code, 6 Laravel. 260+ client reviews, 12+ companies and agencies, 3 custom WordPress plugins, clients in 6 countries.">
 </picture>
 
 ## WordPress, Shopify and Laravel development
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stacks-dark.svg?v=5">
-  <img src="assets/stacks-light.svg?v=5" width="100%" alt="What I build. WordPress: custom themes and plugins, WooCommerce, Elementor, ACF and Gutenberg. Shopify: Online Store 2.0 themes in Liquid. Laravel: SaaS platforms, multi-tenant CRMs, client portals and REST APIs. Custom: security and speed plugins, Windows apps, Chrome extensions, AI agents.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stacks-dark.svg?v=6">
+  <img src="assets/stacks-light.svg?v=6" width="100%" alt="What I build. WordPress: custom themes and plugins, WooCommerce, Elementor, ACF and Gutenberg. Shopify: Online Store 2.0 themes in Liquid. Laravel: SaaS platforms, multi-tenant CRMs, client portals and REST APIs. Custom: security and speed plugins, Windows apps, Chrome extensions, AI agents.">
 </picture>
 
 ## Selected work
@@ -75,15 +75,14 @@ I'm **Abdul Muqeet**, a senior **WordPress developer**, **Shopify developer** an
 ### Custom WordPress plugins
 
 <p>
-  <a href="https://abdul.ecomflows.net/"><img src="assets/work/pl-sentinel.webp" width="32%" alt="Zee Security Sentinel, WordPress firewall and login-protection plugin"></a>
+  <a href="https://github.com/abdul-muqeet2k/wp-sentinel-security"><img src="assets/work/pl-sentinel.webp?v=6" width="32%" alt="WP Sentinel Security, WordPress plugin that finds and cleans hacked files"></a>
   <a href="https://abdul.ecomflows.net/"><img src="assets/work/pl-sbs.webp" width="32%" alt="SBS Security, WordPress plugin for encrypted intake data and spam filtering"></a>
   <a href="https://abdul.ecomflows.net/"><img src="assets/work/pl-speed.webp" width="32%" alt="Speed Optimizer, WordPress caching and Core Web Vitals plugin"></a>
 </p>
 
-- **Zee Security Sentinel**: firewall, login protection and file monitoring.
+- **[WP Sentinel Security](https://github.com/abdul-muqeet2k/wp-sentinel-security)**: finds hacked files, injected spam and backdoors, then cleans up with quarantine and rollback. Adds login lockout, file monitoring and a light firewall. Free to download.
 - **SBS Security**: encrypted form data and spam filtering, built for medical billing sites.
 - **Speed Optimizer**: caching, WebP images and lazy loading for better Core Web Vitals.
-- **[WP Sentinel Security](https://github.com/abdul-muqeet2k/wp-sentinel-security)**: finds hacked files, injected spam and backdoors, then cleans up with quarantine and rollback. Free to download.
 
 ## Alpha Merge Downloader
 
@@ -92,8 +91,8 @@ I'm **Abdul Muqeet**, a senior **WordPress developer**, **Shopify developer** an
 My free download manager for Windows. It uses up to 32 connections per file, merges Wi-Fi, Ethernet and a phone hotspot, resumes after restarts and downloads video in up to 4K.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/merge-dark.svg?v=5">
-  <img src="assets/merge-light.svg?v=5" width="100%" alt="How Alpha Merge works: one file is split over Ethernet, Wi-Fi and a phone hotspot with up to 32 connections. Faster links fetch more, and a connection that finishes takes over half of the largest part still downloading.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/merge-dark.svg?v=6">
+  <img src="assets/merge-light.svg?v=6" width="100%" alt="How Alpha Merge works: one file is split over Ethernet, Wi-Fi and a phone hotspot with up to 32 connections. Faster links fetch more, and a connection that finishes takes over half of the largest part still downloading.">
 </picture>
 
 **[Download for Windows](https://github.com/abdul-muqeet2k/alpha-merge-downloader/releases/latest)** or [read the code](https://github.com/abdul-muqeet2k/alpha-merge-downloader).
@@ -101,15 +100,15 @@ My free download manager for Windows. It uses up to 32 connections per file, mer
 ## What clients say
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/reviews-dark.svg?v=5">
-  <img src="assets/reviews-light.svg?v=5" width="100%" alt="5.0 from 260+ client reviews. holmanjanelle, United States: This Shopify ecommerce website developer is amazing. VitalAxion: Abdul brings an excellent combination of technical expertise and creativity.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/reviews-dark.svg?v=6">
+  <img src="assets/reviews-light.svg?v=6" width="100%" alt="5.0 from 260+ client reviews. holmanjanelle, United States: This Shopify ecommerce website developer is amazing. VitalAxion: Abdul brings an excellent combination of technical expertise and creativity.">
 </picture>
 
 ## How I build with AI
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ai-dark.svg?v=5">
-  <img src="assets/ai-light.svg?v=5" width="100%" alt="Four steps. Scope: read the codebase and the brief. Build: Claude Code and MCP servers write the first draft. Review: I read every diff, run the tests and check it in a real browser. Ship: deploy, monitor and support.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ai-dark.svg?v=6">
+  <img src="assets/ai-light.svg?v=6" width="100%" alt="Four steps. Scope: read the codebase and the brief. Build: Claude Code and MCP servers write the first draft. Review: I read every diff, run the tests and check it in a real browser. Ship: deploy, monitor and support.">
 </picture>
 
 I also build AI into products: **Abby**, the assistant inside the States Credentialing CRM, plus chatbots and agents on Claude, GPT and open-source models.
@@ -117,8 +116,8 @@ I also build AI into products: **Abby**, the assistant inside the States Credent
 ## Skills and tools
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg?v=5">
-  <img src="assets/skills-light.svg?v=5" width="100%" alt="Skill depth. Expert: WordPress, frontend, speed and Core Web Vitals, security and upkeep. Advanced: Shopify, Laravel, technical SEO, AI and automation.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg?v=6">
+  <img src="assets/skills-light.svg?v=6" width="100%" alt="Skill depth. Expert: WordPress, frontend, speed and Core Web Vitals, security and upkeep. Advanced: Shopify, Laravel, technical SEO, AI and automation.">
 </picture>
 
 <p>
@@ -146,8 +145,8 @@ Also: ACF, Gutenberg, Shopify Liquid, Inertia, REST APIs, webhooks, LiteSpeed, c
 ## Website security and hardening
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/security-dark.svg?v=5">
-  <img src="assets/security-light.svg?v=5" width="100%" alt="How a request reaches a site I build: Cloudflare WAF and CDN, a firewall with login rate limits and an IP blocklist, a hardened WordPress or Laravel app, and offsite backups. Brute-force logins and file probes are blocked.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/security-dark.svg?v=6">
+  <img src="assets/security-light.svg?v=6" width="100%" alt="How a request reaches a site I build: Cloudflare WAF and CDN, a firewall with login rate limits and an IP blocklist, a hardened WordPress or Laravel app, and offsite backups. Brute-force logins and file probes are blocked.">
 </picture>
 
 Malware cleanup and hacked-site recovery, WordPress firewall and login protection, Cloudflare WAF, secure forms for healthcare clients, and backups that are restored and tested, not only taken.
@@ -155,15 +154,15 @@ Malware cleanup and hacked-site recovery, WordPress firewall and login protectio
 ## Launch checklist
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/checklist-dark.svg?v=5">
-  <img src="assets/checklist-light.svg?v=5" width="100%" alt="Checked before every handover: SSL and HSTS, security headers, admin login rate limits and 2FA, Core Web Vitals (LCP under 2.5s, INP under 200ms, CLS under 0.1), schema, sitemap.xml and robots.txt, daily offsite backups, uptime monitoring.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/checklist-dark.svg?v=6">
+  <img src="assets/checklist-light.svg?v=6" width="100%" alt="Checked before every handover: SSL and HSTS, security headers, admin login rate limits and 2FA, Core Web Vitals (LCP under 2.5s, INP under 200ms, CLS under 0.1), schema, sitemap.xml and robots.txt, daily offsite backups, uptime monitoring.">
 </picture>
 
 ## Career
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg?v=5">
-  <img src="assets/timeline-light.svg?v=5" width="100%" alt="Career timeline from 2017 to now: Aptech, Softarena Solution, freelance on Fiverr, National IT Solution, Zi Softech, Zee IT Service, EcomFlows Limited, ThemeHive Technologies.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg?v=6">
+  <img src="assets/timeline-light.svg?v=6" width="100%" alt="Career timeline from 2017 to now: Aptech, Softarena Solution, freelance on Fiverr, National IT Solution, Zi Softech, Zee IT Service, EcomFlows Limited, ThemeHive Technologies.">
 </picture>
 
 <details>
@@ -186,7 +185,7 @@ Bachelor's in Information Technology, University of the Punjab. English, Urdu an
 
 <a href="mailto:muqeet.pugc@gmail.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg?v=5">
-    <img src="assets/closing-light.svg?v=5" width="100%" alt="Hire a WordPress, Shopify and Laravel developer: available now for remote work, senior roles and contracts. Email muqeet.pugc@gmail.com">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg?v=6">
+    <img src="assets/closing-light.svg?v=6" width="100%" alt="Hire a WordPress, Shopify and Laravel developer: available now for remote work, senior roles and contracts. Email muqeet.pugc@gmail.com">
   </picture>
 </a>

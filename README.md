@@ -1,14 +1,14 @@
 <a href="https://abdul.ecomflows.net/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=2">
-    <img src="assets/hero-light.svg?v=2" width="100%" alt="Abdul Muqeet, senior WordPress, Shopify and Laravel developer. 6+ years, 300+ Shopify stores, 44 client builds, 5.0 Fiverr rating.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=3">
+    <img src="assets/hero-light.svg?v=3" width="100%" alt="Abdul Muqeet, senior WordPress, Shopify and Laravel developer. 7+ years, 300+ stores and sites, 50 projects, 5.0 Fiverr rating.">
   </picture>
 </a>
 
 <p>
-  <a href="https://abdul.ecomflows.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg?v=2"><img src="assets/btn-portfolio-light.svg?v=2" height="48" alt="See the portfolio of Abdul Muqeet"></picture></a>&nbsp;
-  <a href="mailto:muqeet.pugc@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg?v=2"><img src="assets/btn-email-light.svg?v=2" height="48" alt="Email Abdul Muqeet"></picture></a>&nbsp;
-  <a href="https://www.fiverr.com/dr_webexpert"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-fiverr-dark.svg?v=2"><img src="assets/btn-fiverr-light.svg?v=2" height="48" alt="Hire Abdul Muqeet on Fiverr"></picture></a>
+  <a href="https://abdul.ecomflows.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg?v=3"><img src="assets/btn-portfolio-light.svg?v=3" height="48" alt="See the portfolio of Abdul Muqeet"></picture></a>&nbsp;
+  <a href="mailto:muqeet.pugc@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg?v=3"><img src="assets/btn-email-light.svg?v=3" height="48" alt="Email Abdul Muqeet"></picture></a>&nbsp;
+  <a href="https://www.fiverr.com/dr_webexpert"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-fiverr-dark.svg?v=3"><img src="assets/btn-fiverr-light.svg?v=3" height="48" alt="Hire Abdul Muqeet on Fiverr"></picture></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=abdul-muqeet2k&label=Profile%20views&color=5B43F0&style=for-the-badge" alt="Profile views">
@@ -18,15 +18,84 @@ I'm **Abdul Muqeet**, a senior **WordPress developer**, **Shopify developer** an
 ## WordPress, Shopify and Laravel development
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stacks-dark.svg?v=2">
-  <img src="assets/stacks-light.svg?v=2" width="100%" alt="What I build. WordPress: custom themes and plugins, WooCommerce, Elementor, ACF and Gutenberg. Shopify: Online Store 2.0 themes in Liquid, 300+ stores worked on. Laravel: SaaS platforms, multi-tenant CRMs, client portals and REST APIs. Custom: Chrome extensions, Electron apps, AI agents and automation.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stacks-dark.svg?v=3">
+  <img src="assets/stacks-light.svg?v=3" width="100%" alt="What I build. WordPress: custom themes and plugins, WooCommerce, Elementor, ACF and Gutenberg. Shopify: Online Store 2.0 themes in Liquid. Laravel: SaaS platforms, multi-tenant CRMs, client portals and REST APIs. Custom: security and speed plugins, Windows apps, Chrome extensions, AI agents.">
 </picture>
+
+## Selected work
+
+### WordPress
+
+<p>
+  <a href="https://berletplasticsurgery.com/"><img src="assets/work/wp-berlet.webp" width="49%" alt="Berlet Plastic Surgery, WordPress website"></a>
+  <a href="https://openroadaccess.co.uk/"><img src="assets/work/wp-ora.webp" width="49%" alt="Open Road Access, WordPress website"></a>
+</p>
+<p>
+  <a href="https://zeemedicalbilling.com/"><img src="assets/work/wp-zee.webp" width="49%" alt="Zee Medical Billing, WordPress website"></a>
+  <a href="https://vitalaxion.com/"><img src="assets/work/wp-vital.webp" width="49%" alt="VitalAxion, WordPress and WooCommerce store"></a>
+</p>
+<p>
+  <a href="https://statescredentialing.com/"><img src="assets/work/wp-states.webp" width="32%" alt="States Credentialing, WordPress website"></a>
+  <a href="https://statebillingservices.com/"><img src="assets/work/wp-sbs.webp" width="32%" alt="State Billing Services, WordPress website"></a>
+  <a href="https://relate-ivity.com/"><img src="assets/work/wp-relate.webp" width="32%" alt="Relate-Ivity, WordPress website"></a>
+</p>
+
+### Shopify
+
+<p>
+  <a href="https://shopgatehub.store/"><img src="assets/work/sh-store.webp" width="49%" alt="ShopGate Hub Store, Shopify store"></a>
+  <a href="https://thetilecraft.com/"><img src="assets/work/sh-tile.webp" width="49%" alt="The Tile Craft, Shopify store"></a>
+</p>
+<p>
+  <a href="https://shopgatehub.com/"><img src="assets/work/sh-sgh.webp" width="32%" alt="ShopGate Hub, Shopify store"></a>
+  <a href="https://www.merlincatering.co.uk/"><img src="assets/work/sh-merlin.webp" width="32%" alt="Merlin Catering, Shopify store"></a>
+  <a href="https://razabeautycream.myshopify.com/"><img src="assets/work/sh-raza.webp" width="32%" alt="Raza Beauty, Shopify store"></a>
+</p>
+
+### Laravel
+
+<p>
+  <a href="https://app.eblink.co.za/"><img src="assets/work/la-eblink.webp" width="49%" alt="EBlink CRM, Laravel platform for employee-benefits brokers"></a>
+  <a href="https://statescredentialing.com/"><img src="assets/work/la-states.webp" width="49%" alt="States Credentialing CRM, built with Laravel, Inertia and React"></a>
+</p>
+<p>
+  <a href="https://salflows.com/"><img src="assets/work/la-salflows.webp" width="32%" alt="Salflows, Laravel company website"></a>
+  <a href="https://samnadhub.com/"><img src="assets/work/la-samnad.webp" width="32%" alt="Samnadhub, Laravel company website"></a>
+  <a href="https://novahubtechnologies.com/"><img src="assets/work/la-novahub.webp" width="32%" alt="Novahub Technologies, Laravel agency website"></a>
+</p>
+
+### Custom WordPress plugins
+
+<p>
+  <a href="https://github.com/abdul-muqeet2k/Wp-Sentilnal-Security"><img src="assets/work/pl-sentinel.webp" width="32%" alt="Zee Security Sentinel, WordPress firewall and login-protection plugin"></a>
+  <a href="https://abdul.ecomflows.net/"><img src="assets/work/pl-sbs.webp" width="32%" alt="SBS Security, WordPress plugin for encrypted intake data and spam filtering"></a>
+  <a href="https://abdul.ecomflows.net/"><img src="assets/work/pl-speed.webp" width="32%" alt="Speed Optimizer, WordPress caching and Core Web Vitals plugin"></a>
+</p>
+
+- **Zee Security Sentinel**: firewall, login protection and file monitoring.
+- **SBS Security**: encrypted form data and spam filtering, built for medical billing sites.
+- **Speed Optimizer**: caching, WebP images and lazy loading for better Core Web Vitals.
+
+## Alpha Merge Downloader
+
+<a href="https://github.com/abdul-muqeet2k/alpha-merge-downloader"><img src="assets/work/app-alpha.webp" width="100%" alt="Alpha Merge Downloader, a free download manager for Windows, with its main window and progress window"></a>
+
+My free download manager for Windows. It uses up to 32 connections per file, merges Wi-Fi, Ethernet and a phone hotspot, resumes after restarts and downloads video in up to 4K.
+
+**[Download for Windows](https://github.com/abdul-muqeet2k/alpha-merge-downloader/releases/latest)** or [read the code](https://github.com/abdul-muqeet2k/alpha-merge-downloader).
+
+## Chrome extensions
+
+<a href="https://abdul.ecomflows.net/"><img src="assets/work/app-ebay.webp" width="49%" alt="eBay Product Hunter Pro and FlipBridge, Chrome extensions for eBay sellers"></a>
+
+- **eBay Product Hunter Pro** finds high-demand, low-competition eBay products from sold history, sell-through and competitor stores, with Excel export.
+- **FlipBridge** is a second extension for eBay sellers.
 
 ## Skills and tools
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg?v=2">
-  <img src="assets/skills-light.svg?v=2" width="100%" alt="Skill depth. Expert: WordPress, frontend, speed and Core Web Vitals, security and upkeep. Advanced: Shopify, Laravel, technical SEO, AI and automation.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg?v=3">
+  <img src="assets/skills-light.svg?v=3" width="100%" alt="Skill depth. Expert: WordPress, frontend, speed and Core Web Vitals, security and upkeep. Advanced: Shopify, Laravel, technical SEO, AI and automation.">
 </picture>
 
 <p>
@@ -54,8 +123,8 @@ Also: ACF, Gutenberg, Shopify Liquid, Inertia, REST APIs, webhooks, LiteSpeed, c
 ## Website security and hardening
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/security-dark.svg?v=2">
-  <img src="assets/security-light.svg?v=2" width="100%" alt="How a request reaches a site I build: Cloudflare WAF and CDN, a firewall with login rate limits and an IP blocklist, a hardened WordPress or Laravel app, and offsite backups. Brute-force logins and file probes are blocked.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/security-dark.svg?v=3">
+  <img src="assets/security-light.svg?v=3" width="100%" alt="How a request reaches a site I build: Cloudflare WAF and CDN, a firewall with login rate limits and an IP blocklist, a hardened WordPress or Laravel app, and offsite backups. Brute-force logins and file probes are blocked.">
 </picture>
 
 Malware cleanup and hacked-site recovery, WordPress firewall and login protection, Cloudflare WAF, secure forms for healthcare clients, and backups that are restored and tested, not only taken.
@@ -63,23 +132,15 @@ Malware cleanup and hacked-site recovery, WordPress firewall and login protectio
 ## Launch checklist
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/checklist-dark.svg?v=2">
-  <img src="assets/checklist-light.svg?v=2" width="100%" alt="Checked before every handover: SSL and HSTS, security headers, admin login rate limits and 2FA, Core Web Vitals (LCP under 2.5s, INP under 200ms, CLS under 0.1), schema, sitemap.xml and robots.txt, daily offsite backups, uptime monitoring.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/checklist-dark.svg?v=3">
+  <img src="assets/checklist-light.svg?v=3" width="100%" alt="Checked before every handover: SSL and HSTS, security headers, admin login rate limits and 2FA, Core Web Vitals (LCP under 2.5s, INP under 200ms, CLS under 0.1), schema, sitemap.xml and robots.txt, daily offsite backups, uptime monitoring.">
 </picture>
-
-## Tools I have built
-
-- **eBay Product Hunter Pro**, a Chrome extension that finds high-demand, low-competition eBay products from sold history, sell-through and competitor stores, with Excel export.
-- **FlipBridge**, a Chrome extension for eBay sellers.
-- **[Alpha Merge Downloader](https://github.com/abdul-muqeet2k/alpha-merge-downloader)**, a free Windows download manager: up to 32 connections per file, merges Wi-Fi, Ethernet and a phone hotspot, resumes after restarts, and downloads 4K video. **[Download for Windows](https://github.com/abdul-muqeet2k/alpha-merge-downloader/releases/latest)**
-- **Zee Security Sentinel**, a WordPress firewall and login-protection plugin.
-- **Speed Optimizer**, a Core Web Vitals toolkit for WordPress.
 
 ## Career
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg?v=2">
-  <img src="assets/timeline-light.svg?v=2" width="100%" alt="Career timeline from 2017 to now: Aptech, Softarena Solution, freelance on Fiverr, National IT Solution, Zi Softech, Zee IT Service, EcomFlows Limited, ThemeHive Technologies.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg?v=3">
+  <img src="assets/timeline-light.svg?v=3" width="100%" alt="Career timeline from 2017 to now: Aptech, Softarena Solution, freelance on Fiverr, National IT Solution, Zi Softech, Zee IT Service, EcomFlows Limited, ThemeHive Technologies.">
 </picture>
 
 <details>
@@ -98,18 +159,18 @@ Malware cleanup and hacked-site recovery, WordPress firewall and login protectio
 Bachelor's in Information Technology, University of the Punjab. English, Urdu and Punjabi.
 </details>
 
-44 client builds across healthcare, eCommerce, SaaS and finance are on [abdul.ecomflows.net](https://abdul.ecomflows.net/).
+50 projects across healthcare, eCommerce, SaaS and finance are on [abdul.ecomflows.net](https://abdul.ecomflows.net/).
 
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=2">
-  <img src="assets/activity-light.svg?v=2" width="100%" alt="GitHub activity of Abdul Muqeet: contributions, streaks and repositories, refreshed daily">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=3">
+  <img src="assets/activity-light.svg?v=3" width="100%" alt="GitHub activity of Abdul Muqeet: contributions, streaks and repositories, refreshed daily">
 </picture>
 
 <a href="mailto:muqeet.pugc@gmail.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg?v=2">
-    <img src="assets/closing-light.svg?v=2" width="100%" alt="Hire a WordPress, Shopify and Laravel developer: available now for remote work, senior roles and contracts. Email muqeet.pugc@gmail.com">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg?v=3">
+    <img src="assets/closing-light.svg?v=3" width="100%" alt="Hire a WordPress, Shopify and Laravel developer: available now for remote work, senior roles and contracts. Email muqeet.pugc@gmail.com">
   </picture>
 </a>

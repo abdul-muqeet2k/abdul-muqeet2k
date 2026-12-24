@@ -67,18 +67,18 @@ function wrap(text, max) {
 
 const SNIPPETS = [
   {
-    key: "lv", stack: "Laravel", file: "routes/web.php",
+    key: "wp", stack: "WordPress", file: "zee-security-sentinel.php",
     lines: [
-      ["c", "// States Credentialing CRM"],
-      ["", "Route::middleware(['auth', 'verified'])"],
-      ["", "  ->group(function () {"],
-      ["c", "    // NPI Registry lookup pre-fills forms"],
-      ["", "    Route::get('npi/{npi}', NpiController::class)"],
-      ["s", "      ->middleware('throttle:30,1');"],
-      ["c", "    // Abby, the in-app AI assistant"],
-      ["", "    Route::post('assistant/ask',"],
-      ["s", "      [AssistantController::class, 'ask']);"],
-      ["", "  });"],
+      ["", "<?php"],
+      ["c", "/**"],
+      ["c", " * Plugin Name: Zee Security Sentinel"],
+      ["c", " * Description: Firewall and login protection."],
+      ["c", " */"],
+      ["", "add_action('wp_login_failed', function ($user) {"],
+      ["", "  $ip   = $_SERVER['REMOTE_ADDR'];"],
+      ["s", "  $hits = (int) get_transient(\"zss_$ip\") + 1;"],
+      ["s", "  set_transient(\"zss_$ip\", $hits, HOUR_IN_SECONDS);"],
+      ["", "});"],
     ],
   },
   {
@@ -96,25 +96,39 @@ const SNIPPETS = [
     ],
   },
   {
-    key: "wp", stack: "WordPress", file: "zee-security-sentinel.php",
+    key: "lv", stack: "Laravel", file: "routes/web.php",
     lines: [
-      ["", "<?php"],
-      ["c", "/**"],
-      ["c", " * Plugin Name: Zee Security Sentinel"],
-      ["c", " * Description: Firewall and login protection."],
-      ["c", " */"],
-      ["", "add_action('wp_login_failed', function ($user) {"],
-      ["", "  $ip   = $_SERVER['REMOTE_ADDR'];"],
-      ["s", "  $hits = (int) get_transient(\"zss_$ip\") + 1;"],
-      ["s", "  set_transient(\"zss_$ip\", $hits, HOUR_IN_SECONDS);"],
-      ["", "});"],
+      ["c", "// States Credentialing CRM"],
+      ["", "Route::middleware(['auth', 'verified'])"],
+      ["", "  ->group(function () {"],
+      ["c", "    // NPI Registry lookup pre-fills forms"],
+      ["", "    Route::get('npi/{npi}', NpiController::class)"],
+      ["s", "      ->middleware('throttle:30,1');"],
+      ["c", "    // Abby, the in-app AI assistant"],
+      ["", "    Route::post('assistant/ask',"],
+      ["s", "      [AssistantController::class, 'ask']);"],
+      ["", "  });"],
+    ],
+  },
+  {
+    key: "cu", stack: "Electron", file: "alphamerge.js",
+    lines: [
+      ["c", "// Alpha Merge Downloader, my Windows app"],
+      ["", "class AlphaMerge extends EventEmitter {"],
+      ["", "  constructor(settings) {"],
+      ["", "    super();"],
+      ["", "    this.settings = settings;"],
+      ["c", "    // address -> adapter state"],
+      ["s", "    this.adapters = new Map();"],
+      ["", "  }"],
+      ["", "}"],
     ],
   },
 ];
 
 function hero(t) {
   const W = 1280, H = 580;
-  const LOOP = 30, SLOT = 10; // seconds: each snippet owns 10s of a 30s loop
+  const SLOT = 10, LOOP = SNIPPETS.length * SLOT; // seconds: each snippet owns 10s of the loop
   const pct = (s) => ((s / LOOP) * 100).toFixed(3) + "%";
   const card = { x: 668, y: 48, w: 564, h: 484 };
   const CH = 9.6, LH = 31, FS = 16; // monospace advance, line height, size
@@ -123,12 +137,12 @@ function hero(t) {
 
   // name and statement
   body += `<rect width="${W}" height="${H}" fill="${t.bg}"/>`;
-  body += `<g class="rise" style="animation-delay:.05s"><text x="48" y="164" font-size="146" font-weight="900" letter-spacing="-6" fill="${t.ink}">Abdul</text></g>`;
-  body += `<g class="rise" style="animation-delay:.15s"><text x="48" y="300" font-size="146" font-weight="900" letter-spacing="-6" fill="${t.ink}">Muqeet</text></g>`;
-  body += `<g class="rise" style="animation-delay:.3s"><text x="52" y="354" font-size="25" font-weight="700" fill="${t.ink}">WordPress, Shopify and Laravel developer.</text>`;
-  body += `<text x="52" y="388" font-size="21" fill="${t.ink}">Themes, stores and web apps for clients in the</text>`;
-  body += `<text x="52" y="416" font-size="21" fill="${t.ink}">UK, the US, Canada, the UAE and beyond.</text></g>`;
-  const stats = [["6+", "years building"], ["300+", "Shopify stores"], ["44", "client builds"], ["5.0", "Fiverr rating"]];
+  body += `<g class="rise" style="animation-delay:.05s"><text x="48" y="146" font-size="146" font-weight="900" letter-spacing="-6" fill="${t.ink}">Abdul</text></g>`;
+  body += `<g class="rise" style="animation-delay:.15s"><text x="48" y="276" font-size="146" font-weight="900" letter-spacing="-6" fill="${t.ink}">Muqeet</text></g>`;
+  body += `<g class="rise" style="animation-delay:.3s"><text x="52" y="358" font-size="25" font-weight="700" fill="${t.ink}">WordPress, Shopify and Laravel developer.</text>`;
+  body += `<text x="52" y="392" font-size="21" fill="${t.ink}">Sites, stores, CRMs, plugins and apps for clients</text>`;
+  body += `<text x="52" y="420" font-size="21" fill="${t.ink}">in the UK, the US, Canada, the UAE and beyond.</text></g>`;
+  const stats = [["7+", "years building"], ["300+", "stores and sites"], ["50", "projects"], ["5.0", "Fiverr rating"]];
   stats.forEach(([n, l], i) => {
     const x = 52 + i * 150;
     body += `<g class="rise" style="animation-delay:${0.45 + i * 0.08}s"><text x="${x}" y="490" font-size="44" font-weight="900" letter-spacing="-1.5" fill="${t.ink}">${n}</text>`;
@@ -175,17 +189,17 @@ function hero(t) {
 
   css += `.rise{opacity:0;animation:rise .9s cubic-bezier(.16,1,.3,1) forwards}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.rise{opacity:1}.v1,.v2{opacity:0}}`;
+@media (prefers-reduced-motion:reduce){.rise{opacity:1}.v1,.v2,.v3{opacity:0}}`;
   return svg(W, H, "Abdul Muqeet, WordPress, Shopify and Laravel developer", body, css);
 }
 
 /* ---------------- what I build: one band per stack ---------------- */
 
 const STACKS = [
-  ["wp", "WordPress", "Custom themes and plugins, WooCommerce, Elementor, ACF and Gutenberg, built so a client can run the site without me.", "Built: Berlet Plastic Surgery, Zee Medical Billing, State Billing Services, VitalAxion."],
-  ["sh", "Shopify", "Online Store 2.0 themes in Liquid, sections a merchant can edit, metafields, Shopify APIs and app integrations.", "300+ stores worked on, including EA-LIFE and Merlin Catering."],
-  ["lv", "Laravel", "SaaS platforms, multi-tenant CRMs, client portals and REST APIs in Laravel and MySQL, with Inertia and React.", "Built: EBlink CRM, States Credentialing CRM, BenefitDesk CRM."],
-  ["cu", "Custom", "Chrome extensions, Electron apps, AI agents and automation, API and webhook integrations, hacked-site recovery.", "Built: eBay Product Hunter Pro, FlipBridge, Alpha Merge Downloader."],
+  ["wp", "WordPress", "Custom themes and plugins, WooCommerce, Elementor, ACF and Gutenberg, built so a client can run the site without me.", "Built: Berlet Plastic Surgery, Zee Medical Billing, Open Road Access, VitalAxion."],
+  ["sh", "Shopify", "Online Store 2.0 themes in Liquid, sections a merchant can edit, metafields, Shopify APIs and app integrations.", "Built: ShopGate Hub, The Tile Craft, Merlin Catering, Raza Beauty."],
+  ["lv", "Laravel", "SaaS platforms, multi-tenant CRMs, client portals and REST APIs in Laravel and MySQL, with Inertia and React.", "Built: EBlink CRM, States Credentialing CRM, Salflows, Samnadhub."],
+  ["cu", "Custom", "WordPress security and speed plugins, Windows apps, Chrome extensions, AI agents and API integrations.", "Built: Alpha Merge Downloader, Zee Security Sentinel, Speed Optimizer."],
 ];
 
 function stacks(t) {

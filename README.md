@@ -75,7 +75,7 @@ I'm **Abdul Muqeet**, a senior **WordPress developer**, **Shopify developer** an
 ### Custom WordPress plugins
 
 <p>
-  <a href="https://github.com/abdul-muqeet2k/wp-sentinel-security"><img src="assets/work/pl-sentinel.webp" width="32%" alt="Zee Security Sentinel, WordPress firewall and login-protection plugin"></a>
+  <a href="https://abdul.ecomflows.net/"><img src="assets/work/pl-sentinel.webp" width="32%" alt="Zee Security Sentinel, WordPress firewall and login-protection plugin"></a>
   <a href="https://abdul.ecomflows.net/"><img src="assets/work/pl-sbs.webp" width="32%" alt="SBS Security, WordPress plugin for encrypted intake data and spam filtering"></a>
   <a href="https://abdul.ecomflows.net/"><img src="assets/work/pl-speed.webp" width="32%" alt="Speed Optimizer, WordPress caching and Core Web Vitals plugin"></a>
 </p>
@@ -83,6 +83,7 @@ I'm **Abdul Muqeet**, a senior **WordPress developer**, **Shopify developer** an
 - **Zee Security Sentinel**: firewall, login protection and file monitoring.
 - **SBS Security**: encrypted form data and spam filtering, built for medical billing sites.
 - **Speed Optimizer**: caching, WebP images and lazy loading for better Core Web Vitals.
+- **[WP Sentinel Security](https://github.com/abdul-muqeet2k/wp-sentinel-security)**: finds hacked files, injected spam and backdoors, then cleans up with quarantine and rollback. Free to download.
 
 ## Alpha Merge Downloader
 
@@ -96,13 +97,6 @@ My free download manager for Windows. It uses up to 32 connections per file, mer
 </picture>
 
 **[Download for Windows](https://github.com/abdul-muqeet2k/alpha-merge-downloader/releases/latest)** or [read the code](https://github.com/abdul-muqeet2k/alpha-merge-downloader).
-
-## Chrome extensions
-
-<a href="https://abdul.ecomflows.net/"><img src="assets/work/app-ebay.webp" width="49%" alt="eBay Product Hunter Pro and FlipBridge, Chrome extensions for eBay sellers"></a>
-
-- **eBay Product Hunter Pro** finds high-demand, low-competition eBay products from sold history, sell-through and competitor stores, with Excel export.
-- **FlipBridge** is a second extension for eBay sellers.
 
 ## What clients say
 

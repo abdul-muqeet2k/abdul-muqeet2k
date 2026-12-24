@@ -75,7 +75,7 @@ I'm **Abdul Muqeet**, a senior **WordPress developer**, **Shopify developer** an
 ### Custom WordPress plugins
 
 <p>
-  <a href="https://github.com/abdul-muqeet2k/Wp-Sentilnal-Security"><img src="assets/work/pl-sentinel.webp" width="32%" alt="Zee Security Sentinel, WordPress firewall and login-protection plugin"></a>
+  <a href="https://github.com/abdul-muqeet2k/wp-sentinel-security"><img src="assets/work/pl-sentinel.webp" width="32%" alt="Zee Security Sentinel, WordPress firewall and login-protection plugin"></a>
   <a href="https://abdul.ecomflows.net/"><img src="assets/work/pl-sbs.webp" width="32%" alt="SBS Security, WordPress plugin for encrypted intake data and spam filtering"></a>
   <a href="https://abdul.ecomflows.net/"><img src="assets/work/pl-speed.webp" width="32%" alt="Speed Optimizer, WordPress caching and Core Web Vitals plugin"></a>
 </p>
